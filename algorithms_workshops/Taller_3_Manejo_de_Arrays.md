@@ -597,7 +597,7 @@ FinAlgoritmo
 
 ### Ejercicio 14: Transponer una matriz
 
-**Enunciado:** Leer una matriz de 3x3 y crear su matriz transpuesta (intercambiar filas por columnas). Mostrar ambas matrices.
+* Leer una matriz de 3x3 y crear su matriz transpuesta (intercambiar filas por columnas). Mostrar ambas matrices.
 
 **Pseudocodigo**
 
@@ -652,7 +652,7 @@ La primera fila (1, 2, 3) quedó como primera columna.
 
 ### Ejercicio 15: Contar números primos en una matriz
 
-**Enunciado:** Leer una matriz de 4x4 y contar cuántos de sus elementos son números primos. Mostrar el total.
+* Leer una matriz de 4x4 y contar cuántos de sus elementos son números primos. Mostrar el total.
 
 **Pseudocodigo**
 
